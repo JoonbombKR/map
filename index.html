@@ -94,7 +94,7 @@ var branches = [
 
     { name:"솔레아스풋볼 다산신도시점", lat:37.6144635553277, lng:127.158085624272, addr:"경기 남양주시 미금로 134 302호", tel:"031-557-7707" },
 
-    { name:"솔레아스풋볼 서초반포점", lat:37.5029711, lng:127.0120964, addr:"서울 서초구 서초중앙로 238 지하1층", soon:true },
+    { name:"솔레아스풋볼 서초반포점", lat:37.5029711, lng:127.0120964, addr:"서울 서초구 서초중앙로 238 지하1층", tel:"02-532-7935", soon:true },
 
     { name:"솔레아스풋볼 도봉창동점", lat:37.6558426, lng:127.0282190, addr:"서울 도봉구 시루봉로 56 지하2층", soon:true }
 
@@ -189,7 +189,7 @@ branches.forEach(function(branch){
                 display:block;
                 margin-top:2px;
             ">
-                ${branch.soon ? '오픈예정' : '📞 ' + branch.tel}
+                ${branch.tel ? '📞 ' + branch.tel : '오픈예정'}
             </span>
 
         </div>
